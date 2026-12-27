@@ -101,3 +101,21 @@
     sessionStorage.setItem('jahnaviWelcomeShown', '1');
   }
 })();
+
+// Resume window: the panes swing open, then the resume appears
+(() => {
+  const win = document.getElementById('resumeWindow');
+  const dialog = document.getElementById('resumeDialog');
+  let timer;
+  const open = () => {
+    clearTimeout(timer);
+    win.classList.add('open');
+    const wait = matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 1000;
+    timer = setTimeout(() => { if (!dialog.open) dialog.showModal(); }, wait);
+  };
+  win.addEventListener('click', open);
+  document.getElementById('resumeNav').addEventListener('click', open);
+  document.getElementById('resumeClose').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });
+  dialog.addEventListener('close', () => win.classList.remove('open'));
+})();
