@@ -16,6 +16,7 @@
   <script src="script.js" defer></script>
 </head>
 <body>
+  <div class="rings" aria-hidden="true"><i style="--s:22vmax;--y:4%;--x:5%;--t:26s;--d:-3s"></i><i style="--s:12vmax;--y:38%;--x:70%;--t:18s;--d:-11s"></i><i style="--s:30vmax;--y:55%;--x:35%;--t:38s;--d:-24s"></i><i style="--s:9vmax;--y:20%;--x:50%;--t:15s;--d:-8s"></i><i style="--s:16vmax;--y:78%;--x:82%;--t:22s;--d:-17s"></i></div>
   <div class="noise" aria-hidden="true"></div>
   <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
 
@@ -32,6 +33,7 @@
       <a href="#skills">SKILLS</a>
       <a href="#education">EDUCATION</a>
       <a href="#contact">CONTACT</a>
+      <a href="#resume" id="resumeNav">RESUME</a>
     </nav>
     <div class="topbar-actions">
       <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark and light mode" title="Toggle theme">
@@ -94,7 +96,7 @@
         <div class="visual-orbit orbit-one"></div>
         <div class="visual-orbit orbit-two"></div>
         <div class="image-frame">
-          <img src="jahnavi.jpg" alt="Udumula Jahnavi" fetchpriority="high" width="570" height="700">
+          <img src="assets/jahnavi.jpg" alt="Udumula Jahnavi" fetchpriority="high" width="570" height="700">
           <div class="image-vignette"></div>
           <div class="image-label">PROFILE // 001</div>
           <div class="corner corner-tl"></div>
@@ -112,6 +114,16 @@
         <span class="scroll-wheel"></span> SCROLL TO EXPLORE
       </a>
       <div class="hero-index">01 <span>/</span> 04</div>
+    </section>
+
+    <!-- RESUME WINDOW -->
+    <section class="window-section section-shell" id="resume">
+      <div class="win-wrap"><span class="rod"></span><span class="curtain curtain-left"></span><span class="curtain curtain-right"></span>
+      <button class="win" id="resumeWindow" type="button" aria-label="Open the window to read my resume" aria-haspopup="dialog">
+        <span class="win-view"></span><span class="sash sash-left"></span><span class="sash sash-right"></span>
+      </button>
+      <span class="sill"></span><span class="plant"></span><span class="leaf" aria-hidden="true">🌿</span></div>
+      <span class="win-hint">CLICK THE WINDOW TO OPEN MY RESUME ↗</span>
     </section>
 
     <!-- ABOUT -->
@@ -315,6 +327,20 @@
     <span>DESIGNED TO EVOLVE // © <span id="year"></span> JAHNAVI</span>
     <a href="#home" class="back-top">BACK TO TOP ↑</a>
   </footer>
+
+  <dialog class="resume" id="resumeDialog" aria-label="Resume">
+    <button class="btn btn-ghost" id="resumeClose" type="button">CLOSE ✕</button>
+    <h2>Udumula Jahnavi</h2>
+    <p>Guntur, Andhra Pradesh · +91 94410 15434 · jahnaviudumula2@gmail.com</p>
+    <p><a class="contact-link" href="https://linkedin.com/in/jahnavi-udumula-41a8b83ba" target="_blank" rel="noopener noreferrer">LinkedIn Profile ↗</a></p>
+    <h3>Summary</h3><p>Highly motivated CSE student with a strong foundation in programming, data structures, algorithms and problem-solving, seeking an entry-level Software Engineer role.</p>
+    <h3>Education</h3>
+    <p>B.Tech, Computer Science Engineering, R.V.R. &amp; J.C. College of Engineering, 2025–2029, CGPA 8.35/10</p>
+    <p>Intermediate (MPC): 96.2%</p><p>SSC: 89%</p>
+    <h3>Skills</h3><p>C, Java (basics), Python, Data Structures, Algorithms, OOP</p>
+    <h3>Soft skills</h3><p>Communication, leadership, teamwork, adaptability, time management, critical thinking, presentation</p>
+    <h3>Languages</h3><p>English, Telugu</p>
+  </dialog>
 
   <div class="toast" id="toast" role="status" aria-live="polite">SYSTEM READY</div>
 </body>
