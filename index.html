@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070612">
+  <meta name="description" content="Udumula Jahnavi — Computer Science Engineering student at RVRJCE. Portfolio showcasing skills, education and journey.">
+  <meta property="og:title" content="Jahnavi — Developer Portfolio">
+  <meta property="og:description" content="Aspiring Software Engineer | CSE Student | Builder in progress.">
+  <meta property="og:type" content="website">
+  <title>Jahnavi — Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Jahnavi home">
+      <span class="brand-mark">J<span>.</span></span>
+      <span class="brand-name">JAHNAVI<span class="muted">.DEV</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="nav" id="navMenu" aria-label="Main navigation">
+      <a href="#about">ABOUT</a>
+      <a href="#skills">SKILLS</a>
+      <a href="#education">EDUCATION</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark and light mode" title="Toggle theme">
+        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+        </svg>
+        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+      <a class="nav-cta" href="mailto:jahnaviudumula2@gmail.com">HIRE ME <span>↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero section-shell" id="home">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <div class="eyebrow">
+          <span class="status-dot"></span>
+          AVAILABLE FOR INTERNSHIPS &amp; ENTRY-LEVEL ROLES
+        </div>
+        <p class="hero-kicker">COMPUTER SCIENCE ENGINEER</p>
+        <h1>
+          <span class="outline-word">UDUMULA</span><br>
+          <span class="name-word">JAHNAVI<span class="accent">.</span></span>
+        </h1>
+        <div class="hero-role">
+          <span class="role-line"></span>
+          <span id="roleText">ASPIRING SOFTWARE ENGINEER</span>
+          <span class="cursor">▌</span>
+        </div>
+        <p class="hero-description">
+          Highly motivated CSE student with a strong foundation in programming, data structures, algorithms and problem-solving. Building the skills to ship thoughtful software.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary magnetic" href="#contact">GET IN TOUCH <span>↗</span></a>
+          <a class="btn btn-ghost" href="#education">VIEW JOURNEY <span>↓</span></a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <strong>8.35<span>/10</span></strong>
+            <small>CURRENT CGPA</small>
+          </div>
+          <i></i>
+          <div>
+            <strong>96.2<span>%</span></strong>
+            <small>INTERMEDIATE</small>
+          </div>
+          <i></i>
+          <div>
+            <strong>2025</strong>
+            <small>BATCH START</small>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-orbit orbit-one"></div>
+        <div class="visual-orbit orbit-two"></div>
+        <div class="image-frame">
+          <img src="assets/jahnavi.jpg" alt="Udumula Jahnavi" fetchpriority="high" width="570" height="700">
+          <div class="image-vignette"></div>
+          <div class="image-label">PROFILE // 001</div>
+          <div class="corner corner-tl"></div>
+          <div class="corner corner-br"></div>
+        </div>
+        <div class="floating-tag tag-top">
+          <span class="tag-icon">✦</span> CSE STUDENT
+        </div>
+        <div class="floating-tag tag-bottom">
+          <span class="status-dot"></span> OPEN TO LEARN
+        </div>
+        <div class="vertical-code">LEARN • BUILD • GROW • REPEAT</div>
+      </div>
+      <a class="scroll-cue" href="#about">
+        <span class="scroll-wheel"></span> SCROLL TO EXPLORE
+      </a>
+      <div class="hero-index">01 <span>/</span> 04</div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about-section section-shell" id="about">
+      <div class="section-heading reveal">
+        <p class="section-index">01 / ABOUT ME</p>
+        <h2>NOT JUST A <span>USERNAME.</span></h2>
+        <p class="section-sub">A little context behind the code.</p>
+      </div>
+      <div class="about-layout">
+        <div class="about-copy panel reveal">
+          <div class="panel-top">
+            <span>PLAYER_BIO.TXT</span>
+            <span class="panel-dots">● ● ●</span>
+          </div>
+          <p class="lead">Hey, I'm <span class="text-glow">Udumula Jahnavi</span>.</p>
+          <p>
+            I'm a Computer Science Engineering student at R.V.R. &amp; J.C. College of Engineering (Acharya Nagarjuna University), currently in the 2025–2029 batch with a CGPA of <strong>8.35/10</strong>.
+          </p>
+          <p>
+            I have a strong foundation in programming, software development, data structures, algorithms and problem-solving. I'm actively seeking an entry-level Software Engineer role where I can contribute, learn, and grow.
+          </p>
+          <p>
+            Beyond code, I value clear communication, teamwork, leadership and the habit of continuous learning. My current focus: turning solid fundamentals into useful, reliable software.
+          </p>
+          <div class="about-footer">
+            <span>LOCATION: GUNTUR, ANDHRA PRADESH</span>
+            <span>STATUS: LEARNING / BUILDING</span>
+          </div>
+        </div>
+        <div class="profile-card reveal tilt-card">
+          <div class="profile-top">
+            <span>CHARACTER CARD</span>
+            <span class="rarity">✦ HIGH POTENTIAL</span>
+          </div>
+          <div class="avatar-ring">
+            <div class="avatar-initials">UJ<span>+</span></div>
+          </div>
+          <h3>JAHNAVI</h3>
+          <p class="profile-class">CLASS: SOFTWARE ENGINEER IN TRAINING</p>
+          <div class="profile-divider"></div>
+          <div class="profile-row">
+            <span>PRIMARY QUEST</span>
+            <b>BUILD &amp; IMPROVE</b>
+          </div>
+          <div class="profile-row">
+            <span>BASE LOCATION</span>
+            <b>GUNTUR, A.P.</b>
+          </div>
+          <div class="profile-row">
+            <span>LEARNING MODE</span>
+            <b class="online-text">● ACTIVE</b>
+          </div>
+          <div class="xp-track">
+            <div>
+              <span>EXPERIENCE POINTS</span>
+              <b>IN PROGRESS</b>
+            </div>
+            <span class="xp-bar"><i></i></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills-section section-shell" id="skills">
+      <div class="section-heading reveal">
+        <p class="section-index">02 / EQUIPMENT LOADOUT</p>
+        <h2>MY <span>ARSENAL.</span></h2>
+        <p class="section-sub">Tools, subjects and strengths I'm building every day.</p>
+      </div>
+      <div class="skills-layout">
+        <div class="skill-panel panel reveal">
+          <div class="panel-top">
+            <span>SKILL_MATRIX.SYS</span>
+            <span class="live-label">● LIVE DATA</span>
+          </div>
+          <div class="skill-group">
+            <div class="skill-group-title"><span>01</span> PROGRAMMING</div>
+            <div class="skill-chips">
+              <span class="skill-chip">C</span>
+              <span class="skill-chip">JAVA (BASICS)</span>
+              <span class="skill-chip">PYTHON</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <div class="skill-group-title"><span>02</span> CORE SUBJECTS</div>
+            <div class="skill-chips">
+              <span class="skill-chip">DATA STRUCTURES</span>
+              <span class="skill-chip">ALGORITHMS</span>
+              <span class="skill-chip">OOP</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <div class="skill-group-title"><span>03</span> LANGUAGES</div>
+            <div class="skill-chips">
+              <span class="skill-chip">ENGLISH</span>
+              <span class="skill-chip">TELUGU</span>
+            </div>
+          </div>
+        </div>
+        <div class="stats-panel panel reveal">
+          <div class="panel-top">
+            <span>SOFT ATTRIBUTES</span>
+            <span>LVL. 01</span>
+          </div>
+          <div class="attribute">
+            <div><span>COMMUNICATION</span><b>STRONG</b></div>
+            <div class="attribute-track"><i style="--level:90%"></i></div>
+          </div>
+          <div class="attribute">
+            <div><span>LEADERSHIP</span><b>ACTIVE</b></div>
+            <div class="attribute-track"><i style="--level:85%"></i></div>
+          </div>
+          <div class="attribute">
+            <div><span>TEAMWORK</span><b>CO-OP</b></div>
+            <div class="attribute-track"><i style="--level:92%"></i></div>
+          </div>
+          <div class="attribute">
+            <div><span>ADAPTABILITY</span><b>FLEX</b></div>
+            <div class="attribute-track"><i style="--level:88%"></i></div>
+          </div>
+          <p class="stats-note">Soft skills from my resume — qualitative strengths, not technical scores.</p>
+          <div class="soft-skill-tags">
+            <span>TIME MANAGEMENT</span>
+            <span>CRITICAL THINKING</span>
+            <span>PRESENTATION</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION / JOURNEY -->
+    <section class="section journey-section section-shell" id="education">
+      <div class="section-heading reveal">
+        <p class="section-index">03 / LEVEL PROGRESSION</p>
+        <h2>THE <span>JOURNEY.</span></h2>
+        <p class="section-sub">A timeline of learning, growth and next objectives.</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-line"></div>
+        <article class="timeline-item reveal">
+          <div class="timeline-node">01</div>
+          <div class="timeline-card panel">
+            <span class="timeline-year">SCHOOL // SSC</span>
+            <h3>SECONDARY EDUCATION</h3>
+            <p>Completed SSC with <strong>89%</strong>.</p>
+            <span class="timeline-state">FOUNDATION BUILT</span>
+          </div>
+        </article>
+        <article class="timeline-item reveal">
+          <div class="timeline-node">02</div>
+          <div class="timeline-card panel">
+            <span class="timeline-year">INTERMEDIATE // MPC</span>
+            <h3>HIGHER SECONDARY</h3>
+            <p>Completed Intermediate (MPC) with <strong>96.2%</strong>.</p>
+            <span class="timeline-state">NEXT LEVEL UNLOCKED</span>
+          </div>
+        </article>
+        <article class="timeline-item reveal">
+          <div class="timeline-node active-node">03</div>
+          <div class="timeline-card panel">
+            <span class="timeline-year">CURRENT // B.TECH</span>
+            <h3>R.V.R. &amp; J.C. COLLEGE OF ENGINEERING</h3>
+            <p>
+              B.Tech in Computer Science Engineering (Acharya Nagarjuna University) — 2025–2029 batch, currently pursuing with a <strong>8.35/10 CGPA</strong>.
+            </p>
+            <span class="timeline-state active-state">● CURRENT LEVEL</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section section-shell" id="contact">
+      <div class="contact-box reveal">
+        <div class="contact-bg-word">CONNECT</div>
+        <p class="section-index">04 / OPEN CHANNEL</p>
+        <h2>LET'S BUILD<br><span>WHAT'S NEXT.</span></h2>
+        <p class="contact-copy">
+          Looking for an internship, entry-level role, or just want to talk tech? My inbox is open.
+        </p>
+        <a class="btn btn-primary contact-button" href="mailto:jahnaviudumula2@gmail.com">
+          SEND A MESSAGE <span>↗</span>
+        </a>
+        <div class="contact-meta">
+          <a href="mailto:jahnaviudumula2@gmail.com" class="contact-link">jahnaviudumula2@gmail.com</a>
+          <a href="tel:+919441015434" class="contact-link">+91 94410 15434</a>
+          <a href="https://linkedin.com/in/jahnavi-udumula-41a8b83ba" target="_blank" rel="noopener noreferrer" class="contact-link">LinkedIn Profile ↗</a>
+        </div>
+        <div class="contact-corner">END TRANSMISSION_</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#home">
+      <span class="brand-mark">J<span>.</span></span>
+      <span class="brand-name">JAHNAVI<span class="muted">.DEV</span></span>
+    </a>
+    <span>DESIGNED TO EVOLVE // © <span id="year"></span> JAHNAVI</span>
+    <a href="#home" class="back-top">BACK TO TOP ↑</a>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">SYSTEM READY</div>
+</body>
+</html>
